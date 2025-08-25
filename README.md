@@ -3,7 +3,7 @@
 ## Usage
 
 ```bash
-nano nodestatus.sh
+wget -O nodestatus.sh https://raw.githubusercontent.com/notoshi404/nodestatus_script/refs/heads/master/nodestatus.sh
 ```
 
 ```bash
