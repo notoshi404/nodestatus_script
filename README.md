@@ -1,5 +1,9 @@
 # Bitcoin Node Status Script
 
+```bash
+sudo apt install jq watch -y
+```
+
 ## Usage
 
 ```bash
